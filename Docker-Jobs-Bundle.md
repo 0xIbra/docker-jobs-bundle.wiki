@@ -1,6 +1,3 @@
-Docker Jobs Bundle
-==================
-
 Need a batch processing system for your **Symfony** project ?
 Then this bundle will be useful.
 
